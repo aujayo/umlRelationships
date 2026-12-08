@@ -116,5 +116,23 @@ people = [
 
 for person in people:
     print(f"Name: {person.name} | Age: {person.get_age()} | Role: {person.role()}")
+
+# --- Reflection Questions ---
+
+# 1. How does encapsulation protect information in the Person class?
+# Storing age in _age and accessing it through get_age() keeps data access controlled and reduces accidental modification outside the class.
+
+# 2. How does Student inherit features from Person?
+# Student(Person) subclasses Person, reusing __init__, name, _age, and get_age() without rewriting them.
+
+# 3. Why can role() produce different results for different objects?
+# Each subclass overrides role() with its own behavior, so calling person.role() runs the method defined on that object's class.
+
+# 4. Why is Person made an abstract class?
+# Making Person inherit from ABC with an abstract role() method prevents direct instantiation of Person and requires subclasses to implement role().
+
+# 5. How do the four pillars work together in this program?
+# Abstraction defines the role() contract in Person, inheritance shares common attributes and get_age(), encapsulation protects _age, and polymorphism lets different roles respond to the same role() call.
+
     
 
